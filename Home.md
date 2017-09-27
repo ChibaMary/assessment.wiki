@@ -9,5 +9,5 @@ Chrome でしか動作しません。
 [こちら](Results)
 
 ### 検索エンジン
-[google](https://google.com)
+[google](https://google.com)  
 [yahoo](https://yahoo.com)
