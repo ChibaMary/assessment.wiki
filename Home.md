@@ -8,6 +8,6 @@ Chrome でしか動作しません。
 ### 診断結果
 [こちら](Results)
 
-###検索エンジン
+### 検索エンジン
 [google](https://google.com)
 [yahoo](https://yahoo.com)
